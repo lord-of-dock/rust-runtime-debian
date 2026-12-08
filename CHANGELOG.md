@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [convention-change-log](https://github.com/convention-change/convention-change-log) for commit guidelines.
 
+## [1.100.0](https://github.com/lord-of-dock/rust-runtime-debian/compare/v1.99.1...v1.100.0) (2026-12-08)
+
+### ✨ Features
+
+* bump Rust version to 1.100.0 ([57cb889f](https://github.com/lord-of-dock/rust-runtime-debian/commit/57cb889f81ddd1a08ec4a46f9a66d203ba1ba7b7))
+
 ## [1.99.1](https://github.com/lord-of-dock/rust-runtime-debian/compare/v1.99.0...v1.99.1) (2026-11-06)
 
 ### 👷‍ Build System
